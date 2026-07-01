@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harsh Raj – Digital Marketing Specialist</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- WEBGL BACKGROUND -->
+  <canvas id="webgl-canvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">HARSH</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-eyebrow">HARSH RAJ</p>
+      <h1 class="hero-title">
+        <span class="word-wrap"><span class="word">DIGITAL</span></span><br>
+        <span class="word-wrap"><span class="word">MARKETING</span></span><br>
+        <span class="word-wrap"><span class="word">SPECIALIST</span></span>
+      </h1>
+      <p class="hero-sub reveal-hero">Digital Marketing | Social Media Manager | Content Creator &amp; Writer</p>
+      <p class="hero-tagline reveal-hero" style="transition-delay:0.2s">I Love To Push The Brand's Boundaries<br>To Achieve Ambitious Business Goals.</p>
+    </div>
+    <div class="hero-profile">
+      <div class="hero-lightning" aria-hidden="true">
+        <svg viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+          <polyline points="60,10 30,120 70,120 20,290" stroke="#cc44ff" stroke-width="2.5" fill="none" opacity="0.9"/>
+          <polyline points="60,10 30,120 70,120 20,290" stroke="#ffffff" stroke-width="0.8" fill="none" opacity="0.5"/>
+          <polyline points="440,10 470,120 430,120 480,290" stroke="#cc44ff" stroke-width="2.5" fill="none" opacity="0.9"/>
+          <polyline points="440,10 470,120 430,120 480,290" stroke="#ffffff" stroke-width="0.8" fill="none" opacity="0.5"/>
+          <circle cx="60" cy="10" r="18" fill="#cc44ff" opacity="0.2"/>
+          <circle cx="440" cy="10" r="18" fill="#cc44ff" opacity="0.2"/>
+          <polyline points="30,120 0,160" stroke="#cc44ff" stroke-width="1.5" fill="none" opacity="0.6"/>
+          <polyline points="470,120 500,155" stroke="#cc44ff" stroke-width="1.5" fill="none" opacity="0.6"/>
+          <polyline points="70,120 100,145" stroke="#cc44ff" stroke-width="1.2" fill="none" opacity="0.4"/>
+          <polyline points="430,120 400,145" stroke="#cc44ff" stroke-width="1.2" fill="none" opacity="0.4"/>
+        </svg>
+      </div>
+      <img src="profile.png" alt="Harsh Raj" class="profile-pic"/>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about-section" id="about">
+    <h2 class="section-title">ABOUT ME</h2>
+    <p class="about-desc">
+      Digital Marketing Professional With Experience In Social Media Management, Content Strategy, SEO, Meta Ads, Influencer
+      Marketing, And Lead Generation. Passionate About Building Brands Through Data-Driven Strategies, Creative Storytelling, And
+      Performance-Focused Campaigns.
+    </p>
+    <div class="skills-tags">
+      <span>Social Media Management</span>
+      <span class="dot">✦</span>
+      <span>Content Strategy</span>
+      <span class="dot">✦</span>
+      <span>Meta Ads</span>
+      <span class="dot">✦</span>
+      <span>SEO</span>
+      <span class="dot">✦</span>
+      <span>Google Analytics</span>
+    </div>
+  </section>
+
+  <!-- BRANDS -->
+  <section class="section brands-section" id="portfolio">
+    <h2 class="section-title">BRANDS I'VE WORKED WITH</h2>
+    <div class="brands-grid">
+      <div class="brand-card"><img src="Millionify_logo.png" alt="Millionify" class="brand-logo millionify-logo"/></div>
+      <div class="brand-card brand-card-dark"><img src="Purrfect_Grooming_logo.webp" alt="Purrfect Grooming" class="brand-logo purrfect-logo"/></div>
+      <div class="brand-card brand-card-dark"><img src="Fostio_logo.png" alt="Fostio" class="brand-logo fostio-logo"/></div>
+      <div class="brand-card"><img src="ZestFindz_logo.png" alt="ZestFindz" class="brand-logo zestfindz-logo"/></div>
+      <div class="brand-card"><img src="Seller_logo_Transparent.png" alt="Seller" class="brand-logo seller-logo"/></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills-section" id="skills">
+    <h2 class="section-title">DIGITAL MARKETING SKILLS</h2>
+    <p class="section-sub">Comprehensive expertise across all aspects of digital marketing</p>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fas fa-bullseye skill-icon"></i><h3>Digital Marketing &amp; Strategy</h3><ul><li>Campaign Planning &amp; Execution</li><li>Marketing Strategy</li><li>Lead Generation</li><li>Competitor Analysis</li></ul></div>
+      <div class="skill-card"><i class="fas fa-search skill-icon"></i><h3>SEO &amp; Content Marketing</h3><ul><li>Keyword Research</li><li>On-Page SEO</li><li>Content Strategy &amp; Planning</li><li>SEO Performance Tracking</li></ul></div>
+      <div class="skill-card"><i class="fas fa-ad skill-icon"></i><h3>Paid Advertising</h3><ul><li>Meta Ads (Facebook &amp; Instagram)</li><li>Google Ads</li><li>Audience Targeting</li><li>Campaign Optimization</li></ul></div>
+      <div class="skill-card"><i class="fas fa-chart-line skill-icon"></i><h3>Analytics &amp; Reporting</h3><ul><li>Google Analytics</li><li>Performance Reporting</li><li>Data Analysis</li><li>Campaign Insights</li></ul></div>
+      <div class="skill-card"><i class="fas fa-share-alt skill-icon"></i><h3>Social Media &amp; Content</h3><ul><li>Social Media Management</li><li>Content Strategy &amp; Planning</li><li>Content Creation &amp; Copywriting</li><li>Community Management</li></ul></div>
+      <div class="skill-card"><i class="fas fa-handshake skill-icon"></i><h3>Brand Growth &amp; Collaboration</h3><ul><li>Influencer Marketing</li><li>Seller Acquisition &amp; Onboarding</li><li>Brand Awareness Campaigns</li><li>Cross-Functional Collaboration</li></ul></div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="section tools-section">
+    <h2 class="section-title">TOOLS &amp; PLATFORMS</h2>
+    <div class="tools-grid">
+      <div class="tool-card"><i class="fas fa-magnifying-glass-chart tool-icon"></i><h3>SEO &amp; Research</h3><ul><li>Google Keyword Planner</li><li>Google Search Console</li><li>SEMrush</li><li>Ahrefs</li></ul></div>
+      <div class="tool-card"><i class="fas fa-chart-bar tool-icon"></i><h3>Analytics &amp; Advertising</h3><ul><li>Google Analytics</li><li>Google Ads</li><li>Meta Ads Manager</li><li>Meta Business Suite</li></ul></div>
+      <div class="tool-card"><i class="fas fa-pen-nib tool-icon"></i><h3>Content &amp; Marketing</h3><ul><li>Canva</li><li>CapCut</li><li>Meta Business Suite</li><li>WordPress</li></ul></div>
+    </div>
+  </section>
+
+  <!-- WORK EXPERIENCE -->
+  <section class="section experience-section">
+    <h2 class="section-title">WORK EXPERIENCE</h2>
+    <div class="exp-grid">
+      <div class="exp-card">
+        <div class="exp-header"><div><span class="exp-company">ZestFindz (E-commerce)</span><span class="exp-role">Digital Marketing Executive</span></div><span class="exp-date">July 2025 – Present</span></div>
+        <div class="exp-body">
+          <div class="exp-text">
+            <p><strong>Objective:</strong><br>Increase brand awareness, grow social media engagement, generate leads, and onboard more sellers to the marketplace.</p>
+            <p><strong>Strategy:</strong><br>Developed a content strategy focused on educational, promotional, and trend-based content. Leveraged Meta Ads for lead generation and seller acquisition while maintaining consistent audience engagement across social media platforms.</p>
+            <p><strong>Execution:</strong></p>
+            <ul><li>Created content planning and content calendars</li><li>Planned and optimized Meta Ads campaigns</li><li>Engaged with the audience and monitored performance metrics</li><li>Conducted seller outreach and onboarding initiatives</li></ul>
+            <p><strong>Results:</strong></p>
+            <ul><li>Increased organic reach and engagement across social media platforms</li><li>Generated leads through targeted Meta Ads campaigns</li><li>Successfully onboarded new sellers to the platform</li><li>Improved overall brand visibility and marketplace growth</li></ul>
+          </div>
+          <div class="exp-image-placeholder"><img src="zestfindz_work.png" alt="ZestFindz Instagram Dashboard" class="exp-img"/></div>
+        </div>
+      </div>
+      <div class="exp-card">
+        <div class="exp-header"><div><span class="exp-company">Millionify</span><span class="exp-role">Digital Marketing Executive</span></div><span class="exp-date">May 2024 – June 2025</span></div>
+        <div class="exp-body">
+          <div class="exp-text">
+            <p><strong>Objective:</strong><br>Improve audience engagement, increase product interest, and strengthen organic website growth.</p>
+            <p><strong>Strategy:</strong><br>Executed digital marketing campaigns combining interactive video content, SEO optimization, and data-driven content planning to attract and engage the target audience.</p>
+            <p><strong>Execution:</strong></p>
+            <ul><li>Planned and launched digital marketing campaigns</li><li>Created interactive video-based content</li><li>Optimized SEO and content strategies</li><li>Monitored campaign performance and user behavior</li><li>Collaborated with internal teams to ensure timely execution</li></ul>
+            <p><strong>Results:</strong></p>
+            <ul><li>Increased audience engagement by 90%</li><li>Increased product demo requests by 60%</li><li>Achieved 200% growth in organic visibility</li><li>Increased website traffic by 150%</li></ul>
+          </div>
+          <div class="exp-image-placeholder"><img src="millionify_work.png" alt="Millionify Content Results" class="exp-img"/></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <h2 class="section-title">CONTACT</h2>
+    <p class="section-sub">Let's Work Together</p>
+    <p class="contact-desc">I'd Love To Hear From You! Whether You're Looking To Collaborate On A Project, Explore New Opportunities, Or Just Talk Digital Marketing, Feel Free To Reach Out.</p>
+    <div class="contact-grid">
+      <div class="contact-card"><i class="fas fa-envelope contact-icon"></i><h4>Email</h4><a href="mailto:rajharsh793@gmail.com">rajharsh793@gmail.com</a></div>
+      <div class="contact-card"><i class="fab fa-linkedin contact-icon"></i><h4>LinkedIn</h4><a href="https://www.linkedin.com/in/harsh-raj-b88aba233/" target="_blank" rel="noopener">linkedin.com/in/harsh-raj</a></div>
+      <div class="contact-card"><i class="fab fa-whatsapp contact-icon"></i><h4>WhatsApp / Mobile no.</h4><a href="https://wa.me/919315722362" target="_blank" rel="noopener">+91 93157 22362</a></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Harsh Raj. All rights reserved.</p>
+  </footer>
+
+  <script src="animations.js"></script>
+</body>
+</html>
